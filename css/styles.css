@@ -511,7 +511,7 @@ main.thank-you .btn {
   display: block;
   width: 27px;
   height: 3px;
-  background: #222;
+  background: #ffffff;
   margin: 5px 0;
   border-radius: 3px;
   transition: 0.3s ease;
@@ -537,7 +537,7 @@ main.thank-you .btn {
     top: 100%;
     left: 0;
     width: 100%;
-    background: white;
+    background: rgb(57, 31, 173);
     flex-direction: column;
     align-items: stretch;
     padding: 10px 0;
@@ -553,7 +553,7 @@ main.thank-you .btn {
     display: block;
     padding: 14px 25px;
     text-align: left;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #eeeeee;
   }
 
   .header nav a:last-child {
