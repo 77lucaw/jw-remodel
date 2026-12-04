@@ -133,14 +133,33 @@ if (menuToggle && navigation) {
   });
 }
 
-// Automatically highlight the current page
 
-const currentPage = window.location.pathname.split("/").pop() || "index.html";
+// Automatically highlight the current navigation page
+
+const currentPath = window.location.pathname
+  .split("/")
+  .pop()
+  .toLowerCase();
+
+const pageAliases = {
+  "": "index.html",
+  "index.html": "index.html",
+  "about.html": "about.html",
+  "faq.html": "faq.html",
+  "contact.html": "contact.html",
+  "gallery.html": "gallery.html",
+  "aginginplace.html": "aginginplace.html"
+};
+
+const currentPage = pageAliases[currentPath] || currentPath;
 
 document.querySelectorAll("#main-navigation a").forEach(link => {
-  const linkPage = link.getAttribute("href").split("/").pop();
+  const linkPath = link.getAttribute("href")
+    .split("/")
+    .pop()
+    .toLowerCase();
 
-  if (linkPage === currentPage) {
+  if (linkPath === currentPage) {
     link.classList.add("active-page");
     link.setAttribute("aria-current", "page");
   }
