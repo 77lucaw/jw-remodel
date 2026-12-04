@@ -575,12 +575,13 @@ main.thank-you .btn {
   }
 }
 
-
-/* Active Navigation Link - Desktop */
+/* Active Navigation */
 
 .header nav a.active-page {
-  color: #222222 !important;
+  background-color: #E6F3FF !important;
+  color: #183B56 !important;
   font-weight: 700;
+  border-radius: 5px;
   position: relative;
 }
 
@@ -588,20 +589,19 @@ main.thank-you .btn {
   content: "";
   position: absolute;
   bottom: -5px;
-  left: 0;
-  width: 100%;
+  left: 10%;
+  width: 80%;
   height: 3px;
-  background: #222222;
+  background-color: #8CCAFF;
   border-radius: 3px;
 }
 
-/* Active Navigation Link - Mobile */
-
 @media (max-width: 768px) {
   .header nav a.active-page {
-    background: #eeeeee !important;
-    color: #222222 !important;
-    border-left: 4px solid #222222;
+    background-color: #E6F3FF !important;
+    color: #183B56 !important;
+    border-left: 4px solid #8CCAFF;
+    border-radius: 0;
     padding-left: 21px;
   }
 

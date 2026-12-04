@@ -134,33 +134,37 @@ if (menuToggle && navigation) {
 }
 
 
+
 // Automatically highlight the current navigation page
 
-const currentPath = window.location.pathname
-  .split("/")
-  .pop()
-  .toLowerCase();
-
-const pageAliases = {
-  "": "index.html",
-  "index.html": "index.html",
-  "about.html": "about.html",
-  "faq.html": "faq.html",
-  "contact.html": "contact.html",
-  "gallery.html": "gallery.html",
-  "aginginplace.html": "aginginplace.html"
-};
-
-const currentPage = pageAliases[currentPath] || currentPath;
-
-document.querySelectorAll("#main-navigation a").forEach(link => {
-  const linkPath = link.getAttribute("href")
-    .split("/")
-    .pop()
+function highlightCurrentPage() {
+  const currentPath = window.location.pathname
+    .replace(/\/+$/, "")
     .toLowerCase();
 
-  if (linkPath === currentPage) {
-    link.classList.add("active-page");
-    link.setAttribute("aria-current", "page");
-  }
-});
+  const currentFile = currentPath.split("/").pop() || "index.html";
+
+  const navigationLinks = document.querySelectorAll(".header nav a");
+
+  navigationLinks.forEach(link => {
+    const linkPath = new URL(link.href).pathname
+      .replace(/\/+$/, "")
+      .toLowerCase();
+
+    const linkFile = linkPath.split("/").pop() || "index.html";
+
+    if (linkFile === currentFile) {
+      link.classList.add("active-page");
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.classList.remove("active-page");
+      link.removeAttribute("aria-current");
+    }
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", highlightCurrentPage);
+} else {
+  highlightCurrentPage();
+}
