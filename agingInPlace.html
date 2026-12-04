@@ -36,6 +36,12 @@
 
   <h2>Helping People Stay Safe and Independent at Home</h2>
 
+  <img
+    src="images/aging-in-place-bathroom.jpg"
+    alt="Accessible bathroom featuring a curbless walk-in shower and grab bars"
+    class="aging-hero-image"
+  >
+
   <p>
     Whether you're recovering from an injury, planning for the future,
     or helping a loved one remain in their home, JW Remodel provides
@@ -106,7 +112,7 @@
 
 </section>
 
-<section class="cta-strip">
+<section class="cta-strip aging-cta">
   <h2>Make Your Home Work for You</h2>
   <p>Let's discuss how accessibility improvements can make your home safer and more comfortable.</p>
   <a href="contact.html" class="btn">Request a Free Quote</a>
@@ -144,6 +150,16 @@
     margin-bottom: 30px;
   }
 
+  .aging-hero-image {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    margin: 0 auto 25px;
+  }
+
   .aging-content p {
     margin: 0 0 16px;
   }
@@ -158,14 +174,57 @@
   }
 
   .aging-contact {
-    margin-top: 25px;
-    margin-bottom: 10px;
+    margin: 25px 0 10px;
     text-align: center;
   }
 
   .aging-contact .btn {
     display: inline-block;
     margin: 0;
+  }
+
+  /* Footer call-to-action spacing fix */
+  .aging-cta {
+    box-sizing: border-box;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    padding: 35px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .aging-cta h2,
+  .aging-cta p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+  }
+
+  .aging-cta .btn {
+    display: inline-block;
+    position: static;
+    margin: 5px 0 0;
+    transform: none;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 600px) {
+    .aging-content {
+      padding: 35px 20px;
+    }
+
+    .aging-hero-image {
+      height: 230px;
+    }
+
+    .aging-cta {
+      padding: 30px 18px;
+    }
   }
 </style>
 
