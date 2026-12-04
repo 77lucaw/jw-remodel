@@ -90,3 +90,58 @@ document.addEventListener("keydown", (e) => {
 
 });
 
+
+// Mobile Navigation
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector("#main-navigation");
+
+if (menuToggle && navigation) {
+
+  function closeMenu() {
+    navigation.classList.remove("active");
+    menuToggle.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+  }
+
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("active");
+
+    menuToggle.classList.toggle("active", isOpen);
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+  });
+
+  navigation.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 768) {
+      closeMenu();
+    }
+  });
+}
+
+// Automatically highlight the current page
+
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+document.querySelectorAll("#main-navigation a").forEach(link => {
+  const linkPage = link.getAttribute("href").split("/").pop();
+
+  if (linkPage === currentPage) {
+    link.classList.add("active-page");
+    link.setAttribute("aria-current", "page");
+  }
+});

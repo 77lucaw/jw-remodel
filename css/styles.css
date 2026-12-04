@@ -494,3 +494,118 @@ main.thank-you .btn {
   .thank-you p { font-size: 1rem; }
   main.thank-you .btn { padding: 0.5rem 1rem; }
 }
+
+
+/* Mobile Navigation */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 27px;
+  height: 3px;
+  background: #222;
+  margin: 5px 0;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+
+  .header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .header nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 0;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.12);
+    z-index: 1000;
+  }
+
+  .header nav.active {
+    display: flex;
+  }
+
+  .header nav a {
+    display: block;
+    padding: 14px 25px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+
+  .header nav a:last-child {
+    border-bottom: none;
+  }
+
+  /* Animate hamburger into an X */
+
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
+
+/* Active Navigation Link - Desktop */
+
+.header nav a.active-page {
+  color: #1d4e89;
+  font-weight: 700;
+  position: relative;
+}
+
+.header nav a.active-page::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #1d4e89;
+  border-radius: 3px;
+}
+
+/* Active Navigation Link - Mobile */
+
+@media (max-width: 768px) {
+  .header nav a.active-page {
+    background: #eef4fa;
+    color: #1d4e89;
+    border-left: 4px solid #1d4e89;
+    padding-left: 21px;
+  }
+
+  .header nav a.active-page::after {
+    display: none;
+  }
+}
