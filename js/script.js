@@ -140,20 +140,16 @@ if (menuToggle && navigation) {
 function highlightCurrentPage() {
   const currentPath = window.location.pathname
     .replace(/\/+$/, "")
-    .toLowerCase();
-
-  const currentFile = currentPath.split("/").pop() || "index.html";
+    .toLowerCase() || "/";
 
   const navigationLinks = document.querySelectorAll(".header nav a");
 
   navigationLinks.forEach(link => {
     const linkPath = new URL(link.href).pathname
       .replace(/\/+$/, "")
-      .toLowerCase();
+      .toLowerCase() || "/";
 
-    const linkFile = linkPath.split("/").pop() || "index.html";
-
-    if (linkFile === currentFile) {
+    if (linkPath === currentPath) {
       link.classList.add("active-page");
       link.setAttribute("aria-current", "page");
     } else {
