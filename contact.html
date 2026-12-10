@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>JW Remodel | Bathroom & Basement Remodeling West Seattle</title>
+  <meta name="description" content="JW Remodel provides high-quality home remodeling in West Seattle. Bathrooms and basements with reliable, professional service.">
+  <link rel="canonical" href="https://bathandbasement.com//contact/">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="/favicon.png">
+</head>
+
+<body>
+
+
+<header class="header">
+  <a href="/" class="logo">JW Remodel LLC</a>
+
+  <button class="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav id="main-navigation">
+    <a href="/">Home</a>
+    <a href="/gallery/">Gallery</a>
+    <a href="/about/">About</a>
+    <a href="/aging-in-place-remodeling-west-seattle/">Aging in Place</a>
+    <a href="/frequently-asked-questions/">FAQ</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+</header>
+
+
+<section class="services">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/xqegyynq" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Tell us about your project" required></textarea>
+  <input type="hidden" name="_subject" value="New JW Remodel Lead">
+  <!-- spam protection -->
+  <input type="text" name="_gotcha" style="display:none">
+  <button type="submit" class="btn">Send Message</button>
+  <p class="contact-alt">
+  Or call <a href="tel:2069352889">206-935-2889</a>
+</p>
+</form>
+</section>
+
+<footer>
+  <p>© 2026 JW Remodel | West Seattle</p>
+</footer>
+
+<script>
+const form = document.querySelector('form');
+
+form.addEventListener('submit', function(e) {
+  // Let the form submit normally to Formspree
+  setTimeout(() => {
+    form.reset(); // clear all fields after submission
+  }, 50); // small delay ensures submission goes through
+});
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
