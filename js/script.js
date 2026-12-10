@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // CTA BUTTON TEXT
   if (cta) {
     cta.textContent = "Get a Free Quote";
-    cta.href = "contact.html";
+    cta.href = "/contact/";
   }
 
   // FADE-IN ANIMATION FOR CARDS
