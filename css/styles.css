@@ -687,3 +687,152 @@ main.thank-you .btn {
     font-size: 22px;
   }
 }
+
+/* =================================
+   GETTING HOME READY FOR SALE PAGE
+================================= */
+
+.sale-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 25px 80px;
+  color: #333;
+}
+
+.sale-page h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.sale-underline {
+  width: 65px;
+  height: 3px;
+  background: #8bc5e8;
+  margin: 0 auto 40px;
+}
+
+.sale-intro {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 45px;
+  align-items: start;
+  margin-bottom: 50px;
+}
+
+.sale-intro h2 {
+  font-size: 23px;
+  line-height: 1.4;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.sale-page p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.sale-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.sale-services {
+  margin: 45px 0;
+}
+
+.sale-services h2,
+.sale-contact h2 {
+  font-size: 25px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.sale-service-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 35px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sale-service-list li {
+  position: relative;
+  padding: 12px 15px 12px 35px;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.sale-service-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 8px;
+  color: #79b9df;
+  font-weight: bold;
+}
+
+.sale-contact {
+  margin-top: 55px;
+  padding: 35px;
+  background: #f5f8fa;
+  border-left: 4px solid #8bc5e8;
+  border-radius: 4px;
+}
+
+.sale-contact h2 {
+  margin-top: 0;
+}
+
+.sale-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 13px 27px;
+  background: #8bc5e8;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.sale-button:hover {
+  background: #65a9d3;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .sale-page {
+    padding: 35px 20px 60px;
+  }
+
+  .sale-page h1 {
+    font-size: 29px;
+  }
+
+  .sale-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .sale-image {
+    height: 260px;
+  }
+
+  .sale-service-list {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .sale-contact {
+    padding: 25px 20px;
+  }
+}
