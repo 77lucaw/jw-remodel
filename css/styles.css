@@ -803,8 +803,8 @@ main.thank-you .btn {
   transition: background 0.2s ease;
 }
 
-.sale-button:hover {
-  background: #65a9d3;
+.btn:hover {
+  transform: translateY(-2px);
 }
 
 /* MOBILE */
