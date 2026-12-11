@@ -803,9 +803,6 @@ main.thank-you .btn {
   transition: background 0.2s ease;
 }
 
-.btn:hover {
-  transform: translateY(-2px);
-}
 
 /* MOBILE */
 
@@ -835,4 +832,11 @@ main.thank-you .btn {
   .sale-contact {
     padding: 25px 20px;
   }
+}
+
+.aging-cta .btn:hover {
+  transform: translateY(-2px);
+}
+.cta-strip a.btn:hover {
+  transform: translateY(-2px) !important;
 }
