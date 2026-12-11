@@ -794,7 +794,7 @@ main.thank-you .btn {
   display: inline-block;
   margin-top: 10px;
   padding: 13px 27px;
-  background: #8bc5e8;
+  background: linear-gradient(135deg, #f97316, #ea580c);
   color: #fff;
   text-decoration: none;
   border-radius: 4px;
