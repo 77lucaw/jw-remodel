@@ -616,3 +616,75 @@ main.thank-you .btn {
     height: 2px;
   }
 }
+
+/* Contractor Registration Section */
+.contractor-info {
+  background-color: #f5f7f9;
+  padding: 60px 20px;
+  margin: 40px 0;
+}
+
+.contractor-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+  background-color: #ffffff;
+  border: 1px solid #e2e6ea;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.contractor-container h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+.contractor-container p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.contractor-container strong {
+  color: #333;
+}
+
+.contractor-container a {
+  color: #2878a8;
+  text-decoration: underline;
+}
+
+.contractor-container a:hover {
+  color: #185477;
+}
+
+.contractor-container p:last-child a {
+  display: inline-block;
+  background-color: #2878a8;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.contractor-container p:last-child a:hover {
+  background-color: #185477;
+}
+
+@media (max-width: 600px) {
+  .contractor-info {
+    padding: 35px 15px;
+  }
+
+  .contractor-container {
+    padding: 25px 18px;
+  }
+
+  .contractor-container h2 {
+    font-size: 22px;
+  }
+}
